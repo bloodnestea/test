@@ -1,1 +1,5 @@
-# Heelo, world! 
+# Hello, world! 
+
+i study in netology 
+
+2026 13 08 
